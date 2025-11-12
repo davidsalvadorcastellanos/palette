@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".ImagePalette"
+    android:fitsSystemWindows="true"
+    android:id="@+id/back">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <!-- Toolbar -->
+        <androidx.appcompat.widget.Toolbar
+            android:id="@+id/toolbar"
+            android:layout_width="match_parent"
+            android:layout_height="?attr/actionBarSize"
+            android:background="?attr/colorPrimary"
+            android:title="Palette"
+            android:titleTextColor="@android:color/white" />
+
+        <!-- Imagen seleccionada -->
+        <ImageView
+            android:id="@+id/imageView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:adjustViewBounds="true"
+            android:scaleType="fitCenter"
+            android:transitionName="tranphoto"/>
+
+        <!-- TextViews colores -->
+        <TextView
+            android:id="@+id/tvLightVibrant"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_weight="1"
+            android:gravity="center_vertical|start"
+            android:text="Light Vibrant"
+            android:textColor="@android:color/black" />
+
+        <TextView
+            android:id="@+id/tvMuted"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_weight="1"
+            android:gravity="center_vertical|start"
+            android:text="Muted"
+            android:textColor="@android:color/white" />
+
+        <TextView
+            android:id="@+id/tvDarkMuted"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_weight="1"
+            android:gravity="center_vertical|start"
+            android:text="Dark Muted"
+            android:textColor="@android:color/white" />
+
+        <TextView
+            android:id="@+id/tvLightMuted"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_weight="1"
+            android:gravity="center_vertical|start"
+            android:text="Light Muted"
+            android:textColor="@android:color/black" />
+
+    </LinearLayout>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>
+
